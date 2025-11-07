@@ -1,3 +1,11 @@
+python -m venv venv
+
+
+
+
+
+''''''''''''''''
+
 import sqlite3
 
 #Criar um banco de dados chamado biblioteca.db
@@ -6,7 +14,7 @@ conexao = sqlite3.connect('biblioteca.db')
 cursor = conexao.cursor()
 
 # Criar a tabela Livros 
-
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''
 cursor.execute('''
 CREATE TABLE IF NOT EXISTS Livros (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
