@@ -71,7 +71,7 @@ livros = cursor.fetchall()
 
 # Exibir os resultados 
 for livro in livros:
-if livros:
+ if livros:
     print("Livros Disponiveis:") 
     for livro in livros:
         id, titulo, autor, ano, genero, disponivel = livro
