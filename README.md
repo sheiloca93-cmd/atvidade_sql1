@@ -15,3 +15,4 @@ genero - TEXT	opcional
 
 disponivel - INTEGER 1 = disponível, 0 = indisponível
 
+# atvidade_sql1
